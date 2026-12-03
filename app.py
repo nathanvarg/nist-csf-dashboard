@@ -6,6 +6,7 @@ st.set_page_config(page_title="NIST CSF 2.0 Assessment Tool", layout="wide")
 
 st.title("AI Society (AIS) — NIST CSF 2.0 Risk Dashboard")
 st.subheader("Interactive Governance, Risk & Remediation Simulator")
+st.caption("The University of Texas at Dallas | CYBR 4361 | Fall 2026")
 
 # 1. File Uploader or Default Load
 st.sidebar.header("📂 1. Data Source")
